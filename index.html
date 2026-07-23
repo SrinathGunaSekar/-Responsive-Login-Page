@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="login_page">
+      <header>
+            <h1>Login Page</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Our Product</a>
+            <a href="#">About us</a>
+            <a href="#">Contact</a>
+        </nav>
+      </header>
+    
+      <main class="container">
+        <section class="left">
+         <div class="tabs">
+            <h2 class="active">Login</h2>
+            <h2>Signup</h2>
+         </div>
+       <form id="loginForm">
+        <div class="input-box">
+            <input type="email" name="Email" id="email" placeholder=" " required>
+            <label for="email">Email Address</label>
+        </div>
+        
+        <div class="input-box">
+             <input type="password" name="Pass" id="pass" placeholder=" " required>
+             <label for="pass">Password</label>
+        </div>
+        <div class="options">
+            <label>
+                 <input type="checkbox" id="rememberMe">
+                     Remember Me
+            </label>
+            <span id="showPassword">show</span> 
+            <a href="#">Forgot your password</a> 
+        </div>
+        <button type="submit">Login</button>
+        </form> 
+     </section>
+     <section class="right">
+        <img src="https://i.pinimg.com/originals/66/19/dc/6619dc25d45c22b19d90f704a1036f59.jpg" alt="login image" >
+     </section>
+    </main>
+     <footer>
+        <p>All Copyrights reserved to @abc.com</p>
+    </footer>
+    </div>
+      <!-- <section class="signup_section">
+         <h1>Sign Up</h1>
+         <label for="name">Enter Name</label>
+         <input type="text" name="Name" id="name" placeholder="Enter Your Name"> <br><br>
+
+         <label for="email">Enter Email</label>
+         <input type="email" name="Email" id="email" placeholder="Enter Your Email"><br><br>
+
+         <label for="pass">Enter Password</label>
+         <input type="password" name="Sign_pass" id="sign_pass" placeholder="Enter Password"><br><br>
+
+         <label for="con_pass">Confirm Password</label>
+         <input type="password" name="Con_pass" id="con_pass" placeholder="Confirm Password"> <br><br>
+
+         <input type="button" value="SignUp">
+      </section> -->
+   
+    <script src="script.js"></script>
+</body>
+</html>
